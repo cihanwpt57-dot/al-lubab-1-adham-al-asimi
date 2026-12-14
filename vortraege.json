@@ -1,0 +1,1694 @@
+[
+ {
+  "playlist_nr": 1,
+  "titel": "(1)كتاب الطهارة (الطهارة لغة) ⧸  اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "DoeE9VVicBQ",
+  "dauer_s": 1857,
+  "datei": "vortraege/001-1.md",
+  "rohdaten": "rohdaten/001-1.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 2,
+  "titel": "(2) كتاب الطهارة (حَدُّ الوجهِ) ⧸  اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "xU3gYgDunXg",
+  "dauer_s": 1736,
+  "datei": "vortraege/002-2.md",
+  "rohdaten": "rohdaten/002-2.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 3,
+  "titel": "(3) كتاب الطهارة (وَالسّوَاكِ) ⧸  اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "gMrWg8UbGek",
+  "dauer_s": 1436,
+  "datei": "vortraege/003-3.md",
+  "rohdaten": "rohdaten/003-3.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 4,
+  "titel": "(4) كتاب الطهارة (والمَعَانِي النَّاقِضَةُ لِلْوُضُوء) ⧸  اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "3hg4VvxVGVc",
+  "dauer_s": 1483,
+  "datei": "vortraege/004-4.md",
+  "rohdaten": "rohdaten/004-4.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 5,
+  "titel": "(5) كتاب الطهارة (واْلقَيْء إذَا كان ملء الفَمِ) ⧸  اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "gCPlmFA5mKI",
+  "dauer_s": 1724,
+  "datei": "vortraege/005-5.md",
+  "rohdaten": "rohdaten/005-5.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 6,
+  "titel": "(6) كتاب الطهارة (وسُنَّةُ الغُسْلِ) ⧸  اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "ScxhPWNDRik",
+  "dauer_s": 1846,
+  "datei": "vortraege/006-6.md",
+  "rohdaten": "rohdaten/006-6.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 7,
+  "titel": "(7) كتاب الطهارة (والطّهَارَةُ مِنَ الأَحْدَاث) ⧸  اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "PipRl1U6J88",
+  "dauer_s": 1856,
+  "datei": "vortraege/007-7.md",
+  "rohdaten": "rohdaten/007-7.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 8,
+  "titel": "(8) كتاب الطهارة (وَكُلُّ مَاءٍ وَقَعَتْ فيهِ نَجَاسَةٌ) ⧸  اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "zx-ayDwRL_Q",
+  "dauer_s": 1902,
+  "datei": "vortraege/008-8.md",
+  "rohdaten": "rohdaten/008-8.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 9,
+  "titel": "(9) كتاب الطهارة (إذَا وَقَعتْ نَجَاسَةٌ في أَحَدِ جَانِبَيْهِ) ⧸  اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "Hr2dHutGwn0",
+  "dauer_s": 2032,
+  "datei": "vortraege/009-9.md",
+  "rohdaten": "rohdaten/009-9.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 10,
+  "titel": "(10) كتاب الطهارة (وَإذَا وَقَعتْ في البِئْرِ نَجَاسَةٌ) ⧸  اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "-Y3Ilpt709w",
+  "dauer_s": 1354,
+  "datei": "vortraege/010-10.md",
+  "rohdaten": "rohdaten/010-10.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 11,
+  "titel": "(11) كتاب الطهارة (وَعَدَدُ الدّلاءِ يُعْتَبَرُ) ⧸  اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "C5HDi_USirY",
+  "dauer_s": 1833,
+  "datei": "vortraege/011-11.md",
+  "rohdaten": "rohdaten/011-11.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 12,
+  "titel": "(12) كتاب الطهارة (باب التيمم) ⧸  اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "uTG97NunG7M",
+  "dauer_s": 1660,
+  "datei": "vortraege/012-12.md",
+  "rohdaten": "rohdaten/012-12.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 13,
+  "titel": "(13) كتاب الطهارة (وَالنّية فَرضٌ فِي التّيمُّم) ⧸  اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "76quXmMOAkI",
+  "dauer_s": 1561,
+  "datei": "vortraege/013-13.md",
+  "rohdaten": "rohdaten/013-13.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 14,
+  "titel": "(14) كتاب الطهارة (وَالْمُسَافِرُ إِذِا نَسيَ الْمَاءَ) ⧸  اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "C55B5QaN7gM",
+  "dauer_s": 1724,
+  "datei": "vortraege/014-14.md",
+  "rohdaten": "rohdaten/014-14.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 15,
+  "titel": "(15) كتاب الطهارة (وَالْمَسْحُ عَلَى الْخُفَيْنِ) ⧸  اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "ZJgg7eyxrbM",
+  "dauer_s": 1604,
+  "datei": "vortraege/015-15.md",
+  "rohdaten": "rohdaten/015-15.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 16,
+  "titel": "(16) كتاب الطهارة (وَلا يَجُوزُ الْمَسْحُ عَلَى الْعَمَامَةِ) ⧸  اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "q_-tv3K8l1Y",
+  "dauer_s": 2180,
+  "datei": "vortraege/016-16.md",
+  "rohdaten": "rohdaten/016-16.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 17,
+  "titel": "(17) كتاب الطهارة (وَالْحَيْضُ يُسْقِطُ عَنِ الْحَائِض الصَّلاةَ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "qG6v4KiIdcg",
+  "dauer_s": 2013,
+  "datei": "vortraege/017-17.md",
+  "rohdaten": "rohdaten/017-17.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 18,
+  "titel": "(18) كتاب الطهارة (وَدَمُ الاِسْتِحَاضَةِ) ⧸  اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "gwIttugsel0",
+  "dauer_s": 1777,
+  "datei": "vortraege/018-18.md",
+  "rohdaten": "rohdaten/018-18.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 19,
+  "titel": "(19) كتاب الطهارة (وَالنّفَاسُ هُوَ) ⧸  اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "BLXbVe4kyWc",
+  "dauer_s": 2173,
+  "datei": "vortraege/019-19.md",
+  "rohdaten": "rohdaten/019-19.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 20,
+  "titel": "(20) كتاب الطهارة (وَمَنْ أَصَابَهُ مِنَ النَّجاسَةِ الْمُغَلَّظَةِ) ⧸  اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "OXy8PKdJDhc",
+  "dauer_s": 1813,
+  "datei": "vortraege/020-20.md",
+  "rohdaten": "rohdaten/020-20.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 21,
+  "titel": "(21) كتاب الطهارة وبداية كتاب الصلاة ⧸  اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "Oh_deN0Ye60",
+  "dauer_s": 1735,
+  "datei": "vortraege/021-21.md",
+  "rohdaten": "rohdaten/021-21.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 22,
+  "titel": "(22) كتاب الصلاة (ويُسْتَحَبُّ الِإسْفَارُ بِالْفَجْرِ) ⧸  اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "SLZbuluCJEM",
+  "dauer_s": 1544,
+  "datei": "vortraege/022-22.md",
+  "rohdaten": "rohdaten/022-22.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 23,
+  "titel": "(23) كتاب الصلاة (باب شروط الصلاة) ⧸  اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "jShuNz4OSG0",
+  "dauer_s": 1570,
+  "datei": "vortraege/023-23.md",
+  "rohdaten": "rohdaten/023-23.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 24,
+  "titel": "(24) كتاب الصلاة ( وَيَسْتَقْبِلُ القِبْلَةَ ) ⧸  اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "fKAeoAQ1a4I",
+  "dauer_s": 1421,
+  "datei": "vortraege/024-24.md",
+  "rohdaten": "rohdaten/024-24.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 25,
+  "titel": "(25) كتاب الصلاة ( فَرَائِضُ الصَّلاةِ سِتَّةٌ ) ⧸  اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "uw4yULE5JFM",
+  "dauer_s": 1282,
+  "datei": "vortraege/025-25.md",
+  "rohdaten": "rohdaten/025-25.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 26,
+  "titel": "(26) كتاب الصلاة ( فإذَا دخل الرَّجُلُ فِي الصَّلاةِ ) ⧸  اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "I74S1EUlvN4",
+  "dauer_s": 1465,
+  "datei": "vortraege/026-26.md",
+  "rohdaten": "rohdaten/026-26.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 27,
+  "titel": "(27) كتاب الصلاة ( فإذَا اسْتَوَى قَائِماً كَبَّرَ وَسَجَدَ ) ⧸  اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "85BDLO0iS3I",
+  "dauer_s": 1548,
+  "datei": "vortraege/027-27.md",
+  "rohdaten": "rohdaten/027-27.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 28,
+  "titel": "(28) كتاب الصلاة (ثُمَ يُسَلِّم عَنْ يَمِينِهِ) ⧸  اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "BMkbbn7AvAY",
+  "dauer_s": 1170,
+  "datei": "vortraege/028-28.md",
+  "rohdaten": "rohdaten/028-28.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 29,
+  "titel": "(29) كتاب الصلاة (ولَيْسَ في شَئٍ مِنَ الصَّلَوَاتِ قِرَاءةُ سُورَةٍ بِعَيْنِهَا) ⧸  اللباب",
+  "video_id": "Nnhv540M6vs",
+  "dauer_s": 1265,
+  "datei": "vortraege/029-29.md",
+  "rohdaten": "rohdaten/029-29.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 30,
+  "titel": "(30) كتاب الصلاة (وأَوْلَى النّاس بِالإِمَامَةِ) ⧸  اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "2bjfxfBd4CY",
+  "dauer_s": 1431,
+  "datei": "vortraege/030-30.md",
+  "rohdaten": "rohdaten/030-30.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 31,
+  "titel": "(31) كتاب الصلاة (ويَصُفُّ الرِّجَالَ ثُمُّ الصِّبْيَان) ⧸  اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "3h5JRdtfa2U",
+  "dauer_s": 1305,
+  "datei": "vortraege/031-31.md",
+  "rohdaten": "rohdaten/031-31.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 32,
+  "titel": "(32) كتاب الصلاة (ولا يُصَلِّي المُفْتَرِضُ خَلْفَ المُتَنَفِّلِ) ⧸  اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "CZ_huwSqqpg",
+  "dauer_s": 1356,
+  "datei": "vortraege/032-32.md",
+  "rohdaten": "rohdaten/032-32.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 33,
+  "titel": "(33) كتاب الصلاة (فَإِنْ سَبَقَهُ الْحَدَثُ) ⧸  اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "MWHT4vgWL_s",
+  "dauer_s": 1389,
+  "datei": "vortraege/033-33.md",
+  "rohdaten": "rohdaten/033-33.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 34,
+  "titel": "(34) كتاب الصلاة (وَإنْ رَأى المتَيَمِّمُ المَاءَ) ⧸  اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "r8scBTENUVk",
+  "dauer_s": 1313,
+  "datei": "vortraege/034-34.md",
+  "rohdaten": "rohdaten/034-34.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 35,
+  "titel": "(35) كتاب الصلاة (وَمَنْ فَاتَتْهُ الصَّلاةُ قَضَاهَا) ⧸  اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "jPOupVnmAis",
+  "dauer_s": 1509,
+  "datei": "vortraege/035-35.md",
+  "rohdaten": "rohdaten/035-35.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 36,
+  "titel": "(36) كتاب الصلاة (وَيُكْرَهُ أَنْ يَتَنَفَّلَ بَعْدَ صَلاةِ الْفَجْرِ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "fMDHhYGD5fg",
+  "dauer_s": 1508,
+  "datei": "vortraege/036-36.md",
+  "rohdaten": "rohdaten/036-36.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 37,
+  "titel": "(37) كتاب الصلاة (باب النوافل) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "G3nGPZpCxQ0",
+  "dauer_s": 1317,
+  "datei": "vortraege/037-37.md",
+  "rohdaten": "rohdaten/037-37.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 38,
+  "titel": "(38) كتاب الصلاة (وَالْقِرَاءةُ فِي الْفَرْضِ وَاجِبَةٌ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "d0udndWxf6o",
+  "dauer_s": 1746,
+  "datei": "vortraege/038-38.md",
+  "rohdaten": "rohdaten/038-38.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 39,
+  "titel": "(39) كتاب الصلاة (سُجُودُ السَّهْوِ وَاجِبٌ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "o6PPpf01wAQ",
+  "dauer_s": 1576,
+  "datei": "vortraege/039-39.md",
+  "rohdaten": "rohdaten/039-39.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 40,
+  "titel": "(40) كتاب الصلاة (وَسَهْوَ الإِمَامِ يُوجِبُ عَلَى الْمُؤْتَمَّ السُّجُودَ) ⧸ اللباب",
+  "video_id": "dVJDeWaBRWc",
+  "dauer_s": 1441,
+  "datei": "vortraege/040-40.md",
+  "rohdaten": "rohdaten/040-40.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 41,
+  "titel": "(41) كتاب الصلاة (مَنْ شَكَّ فِي صَلاتِهِ فَلَمْ يَدْرِ أَثَلاثاً صَلَّى أَمْ أرْبَعاً) ⧸ اللباب",
+  "video_id": "jpOywQ5EQZs",
+  "dauer_s": 1331,
+  "datei": "vortraege/041-41.md",
+  "rohdaten": "rohdaten/041-41.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 42,
+  "titel": "(42) كتاب الصلاة (إذا تَعَذّرَ عَلَى الْمَرِيضِ الْقِيَامُ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "3ijAUtzUAYk",
+  "dauer_s": 1588,
+  "datei": "vortraege/042-42.md",
+  "rohdaten": "rohdaten/042-42.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 43,
+  "titel": "(43) كتاب الصلاة (باب سجود التلاوة) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "j32v3ezN2ew",
+  "dauer_s": 1676,
+  "datei": "vortraege/043-43.md",
+  "rohdaten": "rohdaten/043-43.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 44,
+  "titel": "(44) كتاب الصلاة (باب صلاة المسافر) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "MHjm6bB7kfg",
+  "dauer_s": 1468,
+  "datei": "vortraege/044-44.md",
+  "rohdaten": "rohdaten/044-44.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 45,
+  "titel": "(45) كتاب الصلاة (وَمَنْ خَرَجَ مُسَافِراً صَلَّى ركعَتَيْنِ ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "wmG4k2ooA8o",
+  "dauer_s": 1499,
+  "datei": "vortraege/045-45.md",
+  "rohdaten": "rohdaten/045-45.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 46,
+  "titel": "(46) كتاب الصلاة (وإذا صَلى المُسَافِرُ بالمُقمينَ رَكعَتين سلَّم) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "pwpP0-45fNM",
+  "dauer_s": 1416,
+  "datei": "vortraege/046-46.md",
+  "rohdaten": "rohdaten/046-46.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 47,
+  "titel": "(47) كتاب الصلاة (باب صلاة الجمعة ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "PpTxkNasD-8",
+  "dauer_s": 1685,
+  "datei": "vortraege/047-47.md",
+  "rohdaten": "rohdaten/047-47.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 48,
+  "titel": "(48) كتاب الصلاة (وَلا تَجِبُ الْجُمُعةُ عَلَى مُسَافِرٍ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "AZ69vX0lSF8",
+  "dauer_s": 1618,
+  "datei": "vortraege/048-48.md",
+  "rohdaten": "rohdaten/048-48.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 49,
+  "titel": "(49) كتاب الصلاة (باب صلاة العيدين) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "3HHKy9MoD3w",
+  "dauer_s": 1349,
+  "datei": "vortraege/049-49.md",
+  "rohdaten": "rohdaten/049-49.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 50,
+  "titel": "(50) كتاب الصلاة (فَإنْ غُمَّ الْهِلالُ عَلَى النَّاسِ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "gqEiuQwwv8c",
+  "dauer_s": 644,
+  "datei": "vortraege/050-50.md",
+  "rohdaten": "rohdaten/050-50.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 51,
+  "titel": "(51) كتاب الصلاة (إذَا انْكَسَفَتِ الشَّمْسُ صَلَّى الإمَامُ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "ncbAIawRHro",
+  "dauer_s": 1457,
+  "datei": "vortraege/051-51.md",
+  "rohdaten": "rohdaten/051-51.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 52,
+  "titel": "(52) كتاب الصلاة (إذَا اشْتَدَّ الْخَوْفُ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "2cYSmeE-rEk",
+  "dauer_s": 1743,
+  "datei": "vortraege/052-52.md",
+  "rohdaten": "rohdaten/052-52.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 53,
+  "titel": "(53) كتاب الجنائز (وإِذَا أَرَادُوا غَسْلَه وَضَعُوه عَلَى سَرِيرٍ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "xSQKrdyZxRY",
+  "dauer_s": 1766,
+  "datei": "vortraege/053-53.md",
+  "rohdaten": "rohdaten/053-53.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 54,
+  "titel": "(54) كتاب الجنائز (فَإذَا فَرَغُوا مِنْهُ صَلُّوا عَلَيْهِ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "mIxH1KuFLEc",
+  "dauer_s": 1670,
+  "datei": "vortraege/054-54.md",
+  "rohdaten": "rohdaten/054-54.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 55,
+  "titel": "(55) كتاب الجنائز (فَإذَا حَمَلُوهُ عَلَى سَرِيرِهِ أَخَذُوا بِقَوَائِمه الأَرْبَعِ) ⧸ اللباب",
+  "video_id": "wbhoSL9nhk8",
+  "dauer_s": 1277,
+  "datei": "vortraege/055-55.md",
+  "rohdaten": "rohdaten/055-55.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 56,
+  "titel": "(56) باب الشهيد (الشّهِيدُ مَنْ قَتَلَهْ الْمُشْرِكُونَ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "ca0KN6rZCXI",
+  "dauer_s": 2670,
+  "datei": "vortraege/056-56.md",
+  "rohdaten": "rohdaten/056-56.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 57,
+  "titel": "(57) كتاب الزكاة (الزَّكاةٌ وَاجِبَةٌ عَلَى الْحُرِّ الُمسْلِمِ الْبَالِغِ الْعَاقِلِ) ⧸ اللباب",
+  "video_id": "JQ0cYeyDiYg",
+  "dauer_s": 2137,
+  "datei": "vortraege/057-57.md",
+  "rohdaten": "rohdaten/057-57.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 58,
+  "titel": "(58) كتاب الزكاة (لَيْسَ فِي أَقَلَّ مِنْ خِمْسِ ذَوْدٍ مِنْ الإِبِلِ صَدَقَةٌ) ⧸ اللباب",
+  "video_id": "KtQvd1eYM6A",
+  "dauer_s": 1552,
+  "datei": "vortraege/058-58.md",
+  "rohdaten": "rohdaten/058-58.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 59,
+  "titel": "(59) كتاب الزكاة (لَيْسَ فِي أَقَلَّ مِنْ ثَلاثينَ مِنَ الْبَقَرِ صَدَقةٌ) ⧸ اللباب",
+  "video_id": "MCg29_quM9I",
+  "dauer_s": 1276,
+  "datei": "vortraege/059-59.md",
+  "rohdaten": "rohdaten/059-59.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 60,
+  "titel": "(60) كتاب الزكاة (مَنْ وَجَبَ عَلَيْهِ سِنٌّ فَلَمْ تُوْجَدْ عِنْدَهُ) ⧸ اللباب",
+  "video_id": "pGuuwn1_Y5w",
+  "dauer_s": 1897,
+  "datei": "vortraege/060-60.md",
+  "rohdaten": "rohdaten/060-60.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 61,
+  "titel": "(61) كتاب الزكاة (بابُ زكاةِ الفضة) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "cEVHAVIgZ6E",
+  "dauer_s": 1267,
+  "datei": "vortraege/061-61.md",
+  "rohdaten": "rohdaten/061-61.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 62,
+  "titel": "(62) كتاب الزكاة (باب زكاة العروض) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "L1tbZXS3lF8",
+  "dauer_s": 1963,
+  "datei": "vortraege/062-62.md",
+  "rohdaten": "rohdaten/062-62.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 63,
+  "titel": "(63) كتاب الزكاة (بابُ ز كاةِ الزروع والثمار) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "NAspqanWplI",
+  "dauer_s": 1902,
+  "datei": "vortraege/063-63.md",
+  "rohdaten": "rohdaten/063-63.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 64,
+  "titel": "(64) كتاب الزكاة (باب مصارف الزكاة) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "lstERTtRaGk",
+  "dauer_s": 1543,
+  "datei": "vortraege/064-64.md",
+  "rohdaten": "rohdaten/064-64.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 65,
+  "titel": "(65) كتاب الزكاة (باب صدقة الفطر) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "VQeavz9fk2s",
+  "dauer_s": 1493,
+  "datei": "vortraege/065-65.md",
+  "rohdaten": "rohdaten/065-65.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 66,
+  "titel": "(66) كتاب الصوم (الصَّوْمُ ضَرْبَانِ وَاجِبٌ وَنَفْلُ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "oPjQbxRrS5w",
+  "dauer_s": 2006,
+  "datei": "vortraege/066-66.md",
+  "rohdaten": "rohdaten/066-66.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 67,
+  "titel": "(67) كتاب الصوم (الصَّومُ هو الإِمساكُ عَن الأكل وَالشرب وَالجِماع) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "h4xQF9tURj0",
+  "dauer_s": 2846,
+  "datei": "vortraege/067-67.md",
+  "rohdaten": "rohdaten/067-67.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 68,
+  "titel": "(68) كتاب الصوم (وَمَنْ مَاتَ وَ عَلَيْهِ قَضَاءُ رَمَضَانَ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "oPdQNVu6jPc",
+  "dauer_s": 3361,
+  "datei": "vortraege/068-68.md",
+  "rohdaten": "rohdaten/068-68.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 69,
+  "titel": "(69) كتاب الحج (والحَجُّ وَاجِبُ عَلَى الأَحْرَارِ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "20p1JVo4Iec",
+  "dauer_s": 1250,
+  "datei": "vortraege/069-69.md",
+  "rohdaten": "rohdaten/069-69.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 70,
+  "titel": "(70) كتاب الحج (وَ الْمَوَاقِيتُ الّتِي لا يَجُوزُ أن) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "WokjwGfRVsg",
+  "dauer_s": 1764,
+  "datei": "vortraege/070-70.md",
+  "rohdaten": "rohdaten/070-70.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 71,
+  "titel": "(71) كتاب الحج (وَإِذَا أَرَادَ الإحرَامَ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "goMvBniHdMw",
+  "dauer_s": 1603,
+  "datei": "vortraege/071-71.md",
+  "rohdaten": "rohdaten/071-71.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 72,
+  "titel": "(72) كتاب الحج (فَإذَا دَخَل مَكَّة) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "8wJgwmHHUPY",
+  "dauer_s": 1176,
+  "datei": "vortraege/072-72.md",
+  "rohdaten": "rohdaten/072-72.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 73,
+  "titel": "(73) كتاب الحج (ثُم يَخرُجُ إِلى الصَّفَا فَيَصْعّدُ عَلَيْه) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "18EqXENjev4",
+  "dauer_s": 1478,
+  "datei": "vortraege/073-73.md",
+  "rohdaten": "rohdaten/073-73.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 74,
+  "titel": "(74) كتاب الحج (ثُم يَتَوَجَّهُ إِلَى المَوْقفِ فَيَقِفُ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "D0J0CAhtZtc",
+  "dauer_s": 1381,
+  "datei": "vortraege/074-74.md",
+  "rohdaten": "rohdaten/074-74.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 75,
+  "titel": "(75) كتاب الحج (طواف الزيارة و طواف الصدر) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "UhiNzujegEE",
+  "dauer_s": 1500,
+  "datei": "vortraege/075-75.md",
+  "rohdaten": "rohdaten/075-75.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 76,
+  "titel": "(76) كتاب الحج (باب القران) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "VmMERvuRzOc",
+  "dauer_s": 1490,
+  "datei": "vortraege/076-76.md",
+  "rohdaten": "rohdaten/076-76.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 77,
+  "titel": "(77) كتاب الحج (باب التمتع) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "n_ZXGMIovsM",
+  "dauer_s": 1887,
+  "datei": "vortraege/077-77.md",
+  "rohdaten": "rohdaten/077-77.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 78,
+  "titel": "(78) كتاب الحج (باب الجنايات) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "1sse-ukSMEo",
+  "dauer_s": 1512,
+  "datei": "vortraege/078-78.md",
+  "rohdaten": "rohdaten/078-78.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 79,
+  "titel": "(79) كتاب الحج (وَ مَنْ جَامَعَ فِي العُمْرَةِ قَبْلَ أَن يَطُوفَ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "izvL0VULB5M",
+  "dauer_s": 1540,
+  "datei": "vortraege/079-79.md",
+  "rohdaten": "rohdaten/079-79.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 80,
+  "titel": "(80) كتاب الحج (وَمَنْ تَركَ الوُقُوفَ بالمُزْدلِفَةِ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "Fuio5Y4NtDs",
+  "dauer_s": 1644,
+  "datei": "vortraege/080-80.md",
+  "rohdaten": "rohdaten/080-80.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 81,
+  "titel": "(81) كتاب الحج (وَمَنْ كَسَر بَيْضَ صَيْدٍ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "fYI9ddX0-2U",
+  "dauer_s": 1912,
+  "datei": "vortraege/081-81.md",
+  "rohdaten": "rohdaten/081-81.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 82,
+  "titel": "(82) كتاب الحج (إذَا أُحْصِر المُحْرِمُ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "XIonRq1Cu7U",
+  "dauer_s": 1567,
+  "datei": "vortraege/082-82.md",
+  "rohdaten": "rohdaten/082-82.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 83,
+  "titel": "(83) كتاب الحج (الهَدْيُ أَدْنَاهُ شَاةٌ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "BZzDlrwUe2A",
+  "dauer_s": 1459,
+  "datei": "vortraege/083-83.md",
+  "rohdaten": "rohdaten/083-83.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 84,
+  "titel": "(84) كتاب البيوع (البَيْعُ يَنْعَقِد بِالإيْجَابِ وَالقَبُولِ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "9oLktiXunr8",
+  "dauer_s": 1642,
+  "datei": "vortraege/084-84.md",
+  "rohdaten": "rohdaten/084-84.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 85,
+  "titel": "(85) كتاب البيوع (َأيُّهُمَا قَامَ مِنَ المجلِسِ قَبلَ القَبُولِ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "teUVGNZKl_I",
+  "dauer_s": 1660,
+  "datei": "vortraege/085-85.md",
+  "rohdaten": "rohdaten/085-85.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 86,
+  "titel": "(86) كتاب البيوع (وَيَيَجُوزُ الْبَيْعُ بِثَمَنٍ حَالٍّ وَمُؤَجَّلِ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "wgwsyCnIvPE",
+  "dauer_s": 1460,
+  "datei": "vortraege/086-86.md",
+  "rohdaten": "rohdaten/086-86.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 87,
+  "titel": "(87) كتاب البيوع (وَمَنْ بَاعَ صُبرَةَ طَعَامٍ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "XrcQ0hf9knc",
+  "dauer_s": 1937,
+  "datei": "vortraege/087-87.md",
+  "rohdaten": "rohdaten/087-87.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 88,
+  "titel": "(88) كتاب البيوع (وَمَن بَاعَ دَاراً دَخَلَ بِنَاؤُها فِي البَيعِ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "WnJ6YDe_FM8",
+  "dauer_s": 1388,
+  "datei": "vortraege/088-88.md",
+  "rohdaten": "rohdaten/088-88.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 89,
+  "titel": "(89) كتاب البيوع (وَمَنْ بَاعَ ثَمرَةً لَمْ يَبْدُ صَلاحُهَا) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "hWDUJvENPvo",
+  "dauer_s": 2455,
+  "datei": "vortraege/089-89.md",
+  "rohdaten": "rohdaten/089-89.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 90,
+  "titel": "(90) كتاب البيوع (باب خيار الشرط) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "F4I0J3N7Mj0",
+  "dauer_s": 1430,
+  "datei": "vortraege/090-90.md",
+  "rohdaten": "rohdaten/090-90.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 91,
+  "titel": "(91) كتاب البيوع (وَخيَارُ البَائعِ يَمنعُ خُروج المَبيعِ من ملكه) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "QpICCCkTRcQ",
+  "dauer_s": 2411,
+  "datei": "vortraege/091-91.md",
+  "rohdaten": "rohdaten/091-91.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 92,
+  "titel": "(92) كتاب البيوع (باب خيار الرؤية) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "VeRm2e0D6R0",
+  "dauer_s": 1774,
+  "datei": "vortraege/092-92.md",
+  "rohdaten": "rohdaten/092-92.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 93,
+  "titel": "(93) كتاب البيوع (باب خيار الرؤية)من عبارة (وإن رأَى صحن الدَّار)⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "q3GjcPS0LiM",
+  "dauer_s": 2030,
+  "datei": "vortraege/093-93.md",
+  "rohdaten": "rohdaten/093-93.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 94,
+  "titel": "(94) كتاب البيوع (باب خيار العيب)⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "pMTpnaTdm5I",
+  "dauer_s": 1830,
+  "datei": "vortraege/094-94.md",
+  "rohdaten": "rohdaten/094-94.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 95,
+  "titel": "(95) كتاب البيوع (باب خيار العيب)من عبارة (وَالزِّنَا وَ وَلَدُ الزِّنَا عيبٌ فِي الجارِية) اللباب",
+  "video_id": "QkPm2AVbJd8",
+  "dauer_s": 1906,
+  "datei": "vortraege/095-95.md",
+  "rohdaten": "rohdaten/095-95.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 96,
+  "titel": "(96) كتاب البيوع من عبارة (وَمَنْ بَاعَ عَبْداً فَبَاعه المشترِي ثمّ ردَّ عَلَيْهِ بِعَيبٍ) اللباب",
+  "video_id": "MADRG6qDxCU",
+  "dauer_s": 2425,
+  "datei": "vortraege/096-96.md",
+  "rohdaten": "rohdaten/096-96.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 97,
+  "titel": "(97) كتاب البيوع من عبارة (وَلا يَجُوزُ بَيْعُ السَّمَكِ فِي المَاءِ) اللباب",
+  "video_id": "tHq4zvUhE_4",
+  "dauer_s": 2217,
+  "datei": "vortraege/097-97.md",
+  "rohdaten": "rohdaten/097-97.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 98,
+  "titel": "(98) كتاب البيوع من عبارة (وَلا يَجُوزُ الْبَيْعُ بِإِلقَاءِ الحَجَرِ) ⧸ اللباب",
+  "video_id": "g65J5dhteH0",
+  "dauer_s": 2080,
+  "datei": "vortraege/098-98.md",
+  "rohdaten": "rohdaten/098-98.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 99,
+  "titel": "(99) كتاب البيوع من عبارة (وَالبَيْعُ إِلَى النَّيْرُوز) ⧸ اللباب",
+  "video_id": "_IEqKAY2SHg",
+  "dauer_s": 2419,
+  "datei": "vortraege/099-99.md",
+  "rohdaten": "rohdaten/099-99.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 100,
+  "titel": "(100) كتاب البيوع من عبارة (وَنَهَى رَسُولُ اللهِ ﷺ عَنِ النَّجَش) ⧸ اللباب",
+  "video_id": "ZvYmN0K3BoU",
+  "dauer_s": 2148,
+  "datei": "vortraege/100-100.md",
+  "rohdaten": "rohdaten/100-100.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 101,
+  "titel": "(101) كتاب البيوع من عبارة (باب الإقالة) ⧸ اللباب",
+  "video_id": "2RapGeh9CQg",
+  "dauer_s": 2431,
+  "datei": "vortraege/101-101.md",
+  "rohdaten": "rohdaten/101-101.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 102,
+  "titel": "(102) كتاب البيوع من عبارة (باب المرابحة والتولية) ⧸ اللباب",
+  "video_id": "EFEoMdh3rFA",
+  "dauer_s": 2616,
+  "datei": "vortraege/102-102.md",
+  "rohdaten": "rohdaten/102-102.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 103,
+  "titel": "(103) كتاب البيوع من عبارة (وَمَنِ اشْتَرَى شَيئاً مِمَّا يُنْقَل) ⧸ اللباب",
+  "video_id": "TWaLwhAGrgI",
+  "dauer_s": 1702,
+  "datei": "vortraege/103-103.md",
+  "rohdaten": "rohdaten/103-103.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 104,
+  "titel": "(104) كتاب البيوع من عبارة (وَالتَّصَرُّفَ فِي الثَّمَنِ قَبْلَ القَبْضِ) ⧸ اللباب",
+  "video_id": "syijlkFSLhM",
+  "dauer_s": 1762,
+  "datei": "vortraege/104-104.md",
+  "rohdaten": "rohdaten/104-104.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 105,
+  "titel": "(105) كتاب البيوع  (باب الرّبا) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "7i0GRQI2ipA",
+  "dauer_s": 2143,
+  "datei": "vortraege/105-105.md",
+  "rohdaten": "rohdaten/105-105.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 106,
+  "titel": "(106) كتاب البيوع  من عبارة (وَكُلُّ شَيْءٍ نَصَّ رَسُولُ اللهِ ﷺ)  ⧸ اللباب",
+  "video_id": "gbjKDVAut8s",
+  "dauer_s": 2281,
+  "datei": "vortraege/106-106.md",
+  "rohdaten": "rohdaten/106-106.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 107,
+  "titel": "(107) كتاب البيوع  من عبارة (وَيَجُوزُ بَيْعُ الرُّطبِ بِالتَّمْرِ)  ⧸ اللباب",
+  "video_id": "BZdqMU8cxEk",
+  "dauer_s": 1707,
+  "datei": "vortraege/107-107.md",
+  "rohdaten": "rohdaten/107-107.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 108,
+  "titel": "(108) كتاب البيوع  باب السلم  ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "v9gwm4sS1TU",
+  "dauer_s": 1646,
+  "datei": "vortraege/108-108.md",
+  "rohdaten": "rohdaten/108-108.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 109,
+  "titel": "(109) كتاب البيوع  من عبارة ( وَلا يَجُوزُ السَّلَمَ حَتَّى يَكُونَ المُسْلَم ) ⧸ اللباب ⧸",
+  "video_id": "FYpJ0F6-LfE",
+  "dauer_s": 1906,
+  "datei": "vortraege/109-109.md",
+  "rohdaten": "rohdaten/109-109.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 110,
+  "titel": "(110) كتاب البيوع  من عبارة ( وَتَسْمِيَةُ المَكَانِ الّذِي يُوَافِيهِ فِيهِ ) ⧸ اللباب ⧸",
+  "video_id": "wOa32ZL9oeE",
+  "dauer_s": 1688,
+  "datei": "vortraege/110-110.md",
+  "rohdaten": "rohdaten/110-110.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 111,
+  "titel": "(111) كتاب البيوع من عبارة ( وَلا يَجُوزُ بَيْعُ الخَمْرِ وَالخِنْزِيرِ ) ⧸ اللباب ⧸",
+  "video_id": "dAa8ntt8RK4",
+  "dauer_s": 1503,
+  "datei": "vortraege/111-111.md",
+  "rohdaten": "rohdaten/111-111.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 112,
+  "titel": "(112) كتاب الصرف من عبارة ( وَإِذَا بَاعَ الذَّهَبَ بِالفِضَّةِ جَازَ التَّفَاضُلُ ) ⧸ اللباب ⧸",
+  "video_id": "Dk5ypv7EkDg",
+  "dauer_s": 1663,
+  "datei": "vortraege/112-112.md",
+  "rohdaten": "rohdaten/112-112.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 113,
+  "titel": "(113) كتاب الصرف من عبارة ( فَإنْ لَمْ يَتَقَابَضَا حَتّى افْتَرَقَا ) ⧸ اللباب ⧸",
+  "video_id": "wWr38dMqYvc",
+  "dauer_s": 1758,
+  "datei": "vortraege/113-113.md",
+  "rohdaten": "rohdaten/113-113.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 114,
+  "titel": "(114) كتاب الصرف من عبارة ( وَمَنْ بَاعَ دِرْهَمَيْن وَدِينَاراً ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "ooAv_NZrdlc",
+  "dauer_s": 1768,
+  "datei": "vortraege/114-114.md",
+  "rohdaten": "rohdaten/114-114.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 115,
+  "titel": "(115) كتاب الصرف من عبارة ( وَإِذَا اشْتَرَى بِهَا سِلْعَةً ثُمَّ كَسَدَتْ ) ⧸ اللباب ⧸",
+  "video_id": "nj3sywRoxMY",
+  "dauer_s": 2827,
+  "datei": "vortraege/115-115.md",
+  "rohdaten": "rohdaten/115-115.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 116,
+  "titel": "(116) كتاب الرهن ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "MVYWXJtCkWg",
+  "dauer_s": 1988,
+  "datei": "vortraege/116-116.md",
+  "rohdaten": "rohdaten/116-116.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 117,
+  "titel": "(117) كتاب الرهن من عبارة ( وَلا يَجُوزُ رَهْنُ الـمُشَــاع ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "Uf55QI3GY0Q",
+  "dauer_s": 1519,
+  "datei": "vortraege/117-117.md",
+  "rohdaten": "rohdaten/117-117.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 118,
+  "titel": "(118) كتاب الرهن من عبارة ( وإذَا اتّفَقَا عَلَى وَضْعِ الرَّهْنِ ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "qZU8pb5xpMA",
+  "dauer_s": 1455,
+  "datei": "vortraege/118-118.md",
+  "rohdaten": "rohdaten/118-118.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 119,
+  "titel": "(119) كتاب الرهن من عبارة ( فَإِنْ شُرِطَتْ فِي عَقْدِ الرَّهْنِ ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "A24XIjk0SK0",
+  "dauer_s": 1635,
+  "datei": "vortraege/119-119.md",
+  "rohdaten": "rohdaten/119-119.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 120,
+  "titel": "(120) كتاب الرهن من عبارة ( وَإِذَا بَاعَ الرَّاهِنُ الرَّهْنَ ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "HczPHmnQlXI",
+  "dauer_s": 1658,
+  "datei": "vortraege/120-120.md",
+  "rohdaten": "rohdaten/120-120.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 121,
+  "titel": "(121) كتاب الرهن من عبارة ( وَجِنَايَةُ الرَّهْنِ عَلَى الرَّاهِنِ ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "cZ8IUtHN5ao",
+  "dauer_s": 2788,
+  "datei": "vortraege/121-121.md",
+  "rohdaten": "rohdaten/121-121.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 122,
+  "titel": "(122) كتاب الرهن من عبارة ( وَإِذَا رَهَنَ عَيْناً وَاحِدَةً عِنْدَ رَجُلَيْنِ ) ⧸ اللباب ⧸",
+  "video_id": "euvt9U4U-SY",
+  "dauer_s": 1986,
+  "datei": "vortraege/122-122.md",
+  "rohdaten": "rohdaten/122-122.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 123,
+  "titel": "(123) كتاب الرهن من عبارة ( وَلِلْمُرْتَهِنِ أَنْ يَحْفَظَ الرَّهْنَ بِنَفْسِهِ ) ⧸ اللباب ⧸",
+  "video_id": "v5imV-ZLM7M",
+  "dauer_s": 1041,
+  "datei": "vortraege/123-123.md",
+  "rohdaten": "rohdaten/123-123.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 124,
+  "titel": "(124) كتاب الحجر ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "lXuuzwekb2E",
+  "dauer_s": 1731,
+  "datei": "vortraege/124-124.md",
+  "rohdaten": "rohdaten/124-124.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 125,
+  "titel": "(125) كتاب الحجر من عبارة ( وَإِذَا أَقَرَّ بِحَدٍّ أَوْ قِصَاصٍ ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "WLpL9_5OQKo",
+  "dauer_s": 1435,
+  "datei": "vortraege/125-125.md",
+  "rohdaten": "rohdaten/125-125.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 126,
+  "titel": "(126) كتاب الحجر من عبارة ( وَإِنْ تَصَرَّفَ فِيهِ قَبْلَ ذَلِكَ ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "UwnsGAl4L6s",
+  "dauer_s": 1672,
+  "datei": "vortraege/126-126.md",
+  "rohdaten": "rohdaten/126-126.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 127,
+  "titel": "(127) كتاب الحجر من عبارة ( وَبُلُوغِ الغُلامِ بِالاحْتِلامِ ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "iPzJPdOec2g",
+  "dauer_s": 2004,
+  "datei": "vortraege/127-127.md",
+  "rohdaten": "rohdaten/127-127.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 128,
+  "titel": "(128) كتاب الحجر من عبارة (فَإنْ أَقَرَّ فِي حالِ الحَجِرِ بِإقْرَارٍ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "K0Azr0M6Q_o",
+  "dauer_s": 1929,
+  "datei": "vortraege/128-128.md",
+  "rohdaten": "rohdaten/128-128.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 129,
+  "titel": "(129) كتاب الإقرار ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "eYZHyFnXj-M",
+  "dauer_s": 1899,
+  "datei": "vortraege/129-129.md",
+  "rohdaten": "rohdaten/129-129.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 130,
+  "titel": "(130) كتاب الإقرار من عبارة (وَإِنْ قَالَ لَهُ عَلَيَّ أَوْ قِبَلِي) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "p2YrR0TgsfI",
+  "dauer_s": 1736,
+  "datei": "vortraege/130-130.md",
+  "rohdaten": "rohdaten/130-130.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 131,
+  "titel": "(131) كتاب الإقرار من عبارة (ومن أَقرَّ بِحَقٍّ وَقَالَ إِنْ شاء الله) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "soVxcUDb7qM",
+  "dauer_s": 2116,
+  "datei": "vortraege/131-131.md",
+  "rohdaten": "rohdaten/131-131.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 132,
+  "titel": "(132) كتاب الإقرار من عبارة (وَإِذَا قالَ لَهُ عَلَيَّ أَلْفُ دِرْهَم) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "wOY5MNly-M0",
+  "dauer_s": 2067,
+  "datei": "vortraege/132-132.md",
+  "rohdaten": "rohdaten/132-132.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 133,
+  "titel": "(133) كتاب الإقرار من عبارة (وَإِذَا قَالَ لَهُ عَلَيَّ أَلْفُ دِرهَم) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "uanC3zzaHo0",
+  "dauer_s": 1795,
+  "datei": "vortraege/133-133.md",
+  "rohdaten": "rohdaten/133-133.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 134,
+  "titel": "(134) كتاب الإقرار من عبارة (وَمَنْ أَقرَّ بِغُلامٍ) + كتاب الإجارة ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "lyg3hRlYbuM",
+  "dauer_s": 1831,
+  "datei": "vortraege/134-134.md",
+  "rohdaten": "rohdaten/134-134.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 135,
+  "titel": "(135) كتاب الإجارة من عبارة (والمنافع تارة تصير معلومةً بِالمدَّة) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "5BB19Owdjns",
+  "dauer_s": 3573,
+  "datei": "vortraege/135-135.md",
+  "rohdaten": "rohdaten/135-135.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 136,
+  "titel": "(136) كتاب الإجارة من عبارة (وَإِنْ اسْتَأجَرَهَا لِيَركَبَهَا) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "PoUIIUehxyE",
+  "dauer_s": 3314,
+  "datei": "vortraege/136-136.md",
+  "rohdaten": "rohdaten/136-136.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 137,
+  "titel": "(137) كتاب الإجارة من عبارة (وَالأجِيرُ الخَاصُّ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "OfwZ9sZOyhw",
+  "dauer_s": 3485,
+  "datei": "vortraege/137-137.md",
+  "rohdaten": "rohdaten/137-137.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 138,
+  "titel": "(138) كتاب الإجارة من عبارة (وإِنْ قال إِنْ سكنْتَ فِي هَذا الدُّكَان) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "hPEN_jwnlR8",
+  "dauer_s": 3347,
+  "datei": "vortraege/138-138.md",
+  "rohdaten": "rohdaten/138-138.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 139,
+  "titel": "(139) كتاب الإجارة من عبارة (وَكُلُّ صَانِعٍ لِعَمَلِهِ أَثَرٌ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "tUEpNmfvy0Y",
+  "dauer_s": 3201,
+  "datei": "vortraege/139-139.md",
+  "rohdaten": "rohdaten/139-139.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 140,
+  "titel": "(140) كتاب الإجارة من عبارة (وَتَنْفَسِخُ الإِجَارَةُ بِالأعْذَارِ) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "VrVL_VcafZA",
+  "dauer_s": 2848,
+  "datei": "vortraege/140-140.md",
+  "rohdaten": "rohdaten/140-140.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 141,
+  "titel": "(141) كتاب الإجارة من عبارة (ثم ينهض مِنْهُ فَيُشْهِدُ عَلَى البَائِع) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "jj4wskaqeWc",
+  "dauer_s": 2809,
+  "datei": "vortraege/141-141.md",
+  "rohdaten": "rohdaten/141-141.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 142,
+  "titel": "(142) كتاب الإجارة من عبارة (وَلا شُفْعَةَ فِي الدَّارِ الَّتِي) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "qc75GGFaBME",
+  "dauer_s": 2566,
+  "datei": "vortraege/142-142.md",
+  "rohdaten": "rohdaten/142-142.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 143,
+  "titel": "(143) كتاب الشفعة من عبارة ((وَإذَا تَرَكَ الشَّفِيْعُ الإِشْهَادَ)) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "wivHxRjShYc",
+  "dauer_s": 2431,
+  "datei": "vortraege/143-143.md",
+  "rohdaten": "rohdaten/143-143.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 144,
+  "titel": "(144) كتاب الشفعة من عبارة ((وَإِذَا اشْتَرَى ذِمِّيٌّ)) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "dSTVQBt2v1c",
+  "dauer_s": 2165,
+  "datei": "vortraege/144-144.md",
+  "rohdaten": "rohdaten/144-144.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 145,
+  "titel": "(145) كتاب الشفعة من عبارة ((وَإِذَا اجْتَمَعَ الشُّفَعَاءُ)) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "0dBUIjmiPTw",
+  "dauer_s": 2605,
+  "datei": "vortraege/145-145.md",
+  "rohdaten": "rohdaten/145-145.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 146,
+  "titel": "(146) كتاب الشفعة من عبارة (((وَلا تُكْرَهُ الحِيْلَةُ))) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "vhYZyO_YTt8",
+  "dauer_s": 2301,
+  "datei": "vortraege/146-146.md",
+  "rohdaten": "rohdaten/146-146.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 147,
+  "titel": "(147) كتاب الشركة ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "LZVIdBtoUKc",
+  "dauer_s": 2819,
+  "datei": "vortraege/147-147.md",
+  "rohdaten": "rohdaten/147-147.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 148,
+  "titel": "(148) كتاب الشركة من عبارة ((وَتَنْعَقِدُ عَلَى الوكالة والكفالة)) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "njaN-V7lBd4",
+  "dauer_s": 2669,
+  "datei": "vortraege/148-148.md",
+  "rohdaten": "rohdaten/148-148.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 149,
+  "titel": "(149) كتاب الشركة من عبارة ((ولا تجوز بما سوى ذلك)) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "jUvK18LwljU",
+  "dauer_s": 2707,
+  "datei": "vortraege/149-149.md",
+  "rohdaten": "rohdaten/149-149.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 150,
+  "titel": "(150) كتاب الشركة من عبارة ((الوحدانية + حقيقة الصفة الفسية والسلبية)) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "TlnPZe0Mn2U",
+  "dauer_s": 2595,
+  "datei": "vortraege/150-150.md",
+  "rohdaten": "rohdaten/150-150.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 151,
+  "titel": "(151) كتاب الشركة من عبارة ((وَإِذَا مَاتَ أَحَدُ الشَّرِيْكَيْنِ)) ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "7I6fAita1AY",
+  "dauer_s": 2745,
+  "datei": "vortraege/151-151.md",
+  "rohdaten": "rohdaten/151-151.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 152,
+  "titel": "(152) كتاب المضاربة من عبارة (وإِن خَصَّ لَهُ رَبُّ المَالِ التَّصَرُّف) ⧸اللباب⧸ الشيخ أدهم العاسمي",
+  "video_id": "DbTEygQSN04",
+  "dauer_s": 2713,
+  "datei": "vortraege/152-152.md",
+  "rohdaten": "rohdaten/152-152.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 153,
+  "titel": "(153) كتاب المضاربة من عبارة (وإذا مَاتَ رَبُّ المَالِ أَوِ المُضَارِبُ) ⧸اللباب⧸ الشيخ أدهم العاسمي",
+  "video_id": "WTrOxMBhj-4",
+  "dauer_s": 3211,
+  "datei": "vortraege/153-153.md",
+  "rohdaten": "rohdaten/153-153.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 154,
+  "titel": "(154) كتاب المضاربة من عبارة (وَقَالَ أَبُو حنيفة لا يجوز التَّوْكِيلُ) ⧸اللباب⧸ الشيخ أدهم العاسمي",
+  "video_id": "F43HbCzQD6U",
+  "dauer_s": 1835,
+  "datei": "vortraege/154-154.md",
+  "rohdaten": "rohdaten/154-154.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 155,
+  "titel": "(155) كتاب المضاربة من عبارة (وَإِذَا وَكَّلَ الحُرُّ البَالِغُ) ⧸اللباب⧸ الشيخ أدهم العاسمي",
+  "video_id": "0iSOeK8QPlQ",
+  "dauer_s": 3279,
+  "datei": "vortraege/155-155.md",
+  "rohdaten": "rohdaten/155-155.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 156,
+  "titel": "(156) كتاب الوكالة من عبارة (فَإِنْ هَلَكَ المَبِيعُ فِي يَدِهِ) ⧸اللباب⧸ الشيخ أدهم العاسمي",
+  "video_id": "CgkmqIqMRPM",
+  "dauer_s": 3185,
+  "datei": "vortraege/156-156.md",
+  "rohdaten": "rohdaten/156-156.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 157,
+  "titel": "(157) كتاب الوكالة من عبارة (فَإِنْ لَمْ يَبْلُغْهُ العَزْلُ) ⧸اللباب⧸ الشيخ أدهم العاسمي",
+  "video_id": "syg5q2N08QI",
+  "dauer_s": 3147,
+  "datei": "vortraege/157-157.md",
+  "rohdaten": "rohdaten/157-157.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 158,
+  "titel": "(158) كتاب الوكالة من عبارة (وَإِذَا ضَمِنَ الوَكِيلُ بِالبَيْعِ) ⧸اللباب⧸ الشيخ أدهم العاسمي",
+  "video_id": "2zP7w1XOszU",
+  "dauer_s": 2433,
+  "datei": "vortraege/158-158.md",
+  "rohdaten": "rohdaten/158-158.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 159,
+  "titel": "(159) كتاب الوكالة من عبارة (وَالوَكِيلُ بِالخُصُومَةِ وَكِيلٌ بِالقَبض) ⧸اللباب⧸ الشيخ أدهم العاسمي",
+  "video_id": "lfDrnejOi2w",
+  "dauer_s": 2894,
+  "datei": "vortraege/159-159.md",
+  "rohdaten": "rohdaten/159-159.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 160,
+  "titel": "(160) كتاب الكفالة ⧸اللباب⧸ الشيخ أدهم العاسمي",
+  "video_id": "yRVUM41j8KY",
+  "dauer_s": 1911,
+  "datei": "vortraege/160-160.md",
+  "rohdaten": "rohdaten/160-160.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 161,
+  "titel": "(161) كتاب الكفالة من عبارة (وَإذَا مَاتَ المَكْفُولُ بِهِ) ⧸اللباب⧸ الشيخ أدهم العاسمي",
+  "video_id": "3anRI4y7UVc",
+  "dauer_s": 3007,
+  "datei": "vortraege/161-161.md",
+  "rohdaten": "rohdaten/161-161.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 162,
+  "titel": "(162)كتاب الكفالة من عبارة (فَإنْ كَفَلَ بِأمْرِهِ رَجَعَ بِمَا يُؤَدِّي)⧸اللباب⧸ الشيخ أدهم العاسمي",
+  "video_id": "XF-H08t_HIU",
+  "dauer_s": 3054,
+  "datei": "vortraege/162-162.md",
+  "rohdaten": "rohdaten/162-162.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 163,
+  "titel": "(163) كتاب الكفالة من عبارة (وَمَن اسْتَأجَرَ دَابَّةً لِيحمل عَليْها) ⧸اللباب⧸ الشيخ أدهم العاسمي",
+  "video_id": "QLK1KkasJUg",
+  "dauer_s": 2052,
+  "datei": "vortraege/163-163.md",
+  "rohdaten": "rohdaten/163-163.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 164,
+  "titel": "(164) كتاب الحوالة ⧸ اللباب ⧸ الشيخ أدهم العاسمي",
+  "video_id": "WAmaZJEz13c",
+  "dauer_s": 3051,
+  "datei": "vortraege/164-164.md",
+  "rohdaten": "rohdaten/164-164.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 165,
+  "titel": "(165) كتاب الصلح ⧸اللباب⧸ الشيخ أدهم العاسمي",
+  "video_id": "VGFACpN2N00",
+  "dauer_s": 2605,
+  "datei": "vortraege/165-165.md",
+  "rohdaten": "rohdaten/165-165.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 166,
+  "titel": "(166) كتاب الصلح من عبارة (وَإِذَا كَانَ الصُّلحُ عَنْ إِقْرَارٍ) ⧸اللباب⧸ الشيخ أدهم العاسمي",
+  "video_id": "P6t82PYXSJg",
+  "dauer_s": 3065,
+  "datei": "vortraege/166-166.md",
+  "rohdaten": "rohdaten/166-166.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 167,
+  "titel": "(167) كتاب الصلح من عبارة (وَكُلُّ شَيْءٍ وَقَعَ عَلَيْهِ الصُّلحُ) ⧸اللباب⧸ الشيخ أدهم العاسمي",
+  "video_id": "6Gw8xFIBwKU",
+  "dauer_s": 3066,
+  "datei": "vortraege/167-167.md",
+  "rohdaten": "rohdaten/167-167.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 168,
+  "titel": "(168) كتاب الصلح من عبارة (وَلَوِ اسْتَوْفَى نِصْفَ نَصِيبِهِ) ⧸اللباب⧸ الشيخ أدهم العاسمي",
+  "video_id": "oV-qSO5ncy4",
+  "dauer_s": 3134,
+  "datei": "vortraege/168-168.md",
+  "rohdaten": "rohdaten/168-168.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 169,
+  "titel": "(169) كتاب الهبة ⧸اللباب⧸ الشيخ أدهم العاسمي",
+  "video_id": "Z6BmSBalnXE",
+  "dauer_s": 3274,
+  "datei": "vortraege/169-169.md",
+  "rohdaten": "rohdaten/169-169.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 170,
+  "titel": "(170) كتاب الهبة من عبارة (وَلَوْ وَهَبَ دَقِيقاً فِي حِنْطَةٍ) ⧸اللباب⧸ الشيخ أدهم العاسمي",
+  "video_id": "qIujnbvjwJQ",
+  "dauer_s": 3461,
+  "datei": "vortraege/170-170.md",
+  "rohdaten": "rohdaten/170-170.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 171,
+  "titel": "(171) كتاب الهبة من عبارة (إلا أَنْ يُعَوِّضَهُ عَنْهَا) ⧸اللباب⧸ الشيخ أدهم العاسمي",
+  "video_id": "zv9nyyuctBo",
+  "dauer_s": 3345,
+  "datei": "vortraege/171-171.md",
+  "rohdaten": "rohdaten/171-171.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 172,
+  "titel": "(172) كتاب الهبة من عبارة (إلا أَنْ يُعَوِّضَهُ عَنْهَا) ⧸اللباب⧸ الشيخ أدهم العاسمي",
+  "video_id": "ZFZZngWlMSk",
+  "dauer_s": 3568,
+  "datei": "vortraege/172-172.md",
+  "rohdaten": "rohdaten/172-172.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 173,
+  "titel": "(173) كتاب الوقف من عبارة (فَإذَا اسْتُحِقَّ الوَقْفُ علَى اخْتِلافِهِم) ⧸اللباب⧸ الشيخ أدهم العاسمي",
+  "video_id": "Zivj8nvbYkw",
+  "dauer_s": 3603,
+  "datei": "vortraege/173-173.md",
+  "rohdaten": "rohdaten/173-173.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 174,
+  "titel": "(174) كتاب الوقف من عبارة (وَالوَاجِبُ أنْ يَبْدَأَ مِنْ رَيْعِ الوَقْف) ⧸اللباب⧸ الشيخ أدهم العاسمي",
+  "video_id": "CHIoiHvF7Mg",
+  "dauer_s": 3355,
+  "datei": "vortraege/174-174.md",
+  "rohdaten": "rohdaten/174-174.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 175,
+  "titel": "(175) كتاب الغصب ⧸اللباب⧸ الشيخ أدهم العاسمي",
+  "video_id": "GHljdb7L8fI",
+  "dauer_s": 3799,
+  "datei": "vortraege/175-175.md",
+  "rohdaten": "rohdaten/175-175.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 176,
+  "titel": "(176) كتاب الغصب من عبارة (وَمَنْ خَرَقَ ثَوْبَ غَيْرِهِ)  ⧸اللباب⧸ الشيخ أدهم العاسمي",
+  "video_id": "9u22zA2LZN0",
+  "dauer_s": 3058,
+  "datei": "vortraege/176-176.md",
+  "rohdaten": "rohdaten/176-176.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 177,
+  "titel": "(177) كتاب الغصب من عبارة (وَمَنْ غَصَبَ أَرْضاً فَغَرَسَ فِيْهَا)  ⧸اللباب⧸ الشيخ أدهم العاسمي",
+  "video_id": "kVGquZadIio",
+  "dauer_s": 3594,
+  "datei": "vortraege/177-177.md",
+  "rohdaten": "rohdaten/177-177.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 178,
+  "titel": "(178) كتاب الغصب من عبارة (وَثَمَرةُ البُسْتَانِ المَغْصُوبِ)  ⧸اللباب⧸ الشيخ أدهم العاسمي",
+  "video_id": "BzJirHPvEaE",
+  "dauer_s": 3832,
+  "datei": "vortraege/178-178.md",
+  "rohdaten": "rohdaten/178-178.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 179,
+  "titel": "(179) كتاب الوديعة من عبارة (فَإِنْ طَلَبَهَا صَاحِبُهَا)  ⧸اللباب⧸ الشيخ أدهم العاسمي",
+  "video_id": "jv-vw5EpdqQ",
+  "dauer_s": 3581,
+  "datei": "vortraege/179-179.md",
+  "rohdaten": "rohdaten/179-179.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 180,
+  "titel": "(180) كتاب العارية من عبارة (وَلِلمُعِيْرِ أنْ يَرْجِعَ فِي العَارِيَةِ) ⧸اللباب⧸ الشيخ أدهم العاسمي",
+  "video_id": "_twJs8ZixeE",
+  "dauer_s": 3381,
+  "datei": "vortraege/180-180.md",
+  "rohdaten": "rohdaten/180-180.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 181,
+  "titel": "(181) كتاب اللقيط من عبارة (وَإِنِ ادَّعَاهُ اثْنَانِ) ⧸اللباب⧸ الشيخ أدهم العاسمي",
+  "video_id": "YY59WitIhtQ",
+  "dauer_s": 3464,
+  "datei": "vortraege/181-181.md",
+  "rohdaten": "rohdaten/181-181.json",
+  "sammeldatei": "lesen/181-188.md"
+ },
+ {
+  "playlist_nr": 182,
+  "titel": "(182) كتاب اللقطة من عبارة (فَإنْ أَنْفَقَ المُلتَقِطُ عَلَيْهَا) ⧸اللباب⧸ الشيخ أدهم العاسمي",
+  "video_id": "6z5CbgWVeCU",
+  "dauer_s": 3351,
+  "datei": "vortraege/182-182.md",
+  "rohdaten": "rohdaten/182-182.json",
+  "sammeldatei": "lesen/181-188.md"
+ },
+ {
+  "playlist_nr": 183,
+  "titel": "(183) كتاب المفقود ⧸اللباب⧸ الشيخ أدهم العاسمي",
+  "video_id": "4GzPnGihrv8",
+  "dauer_s": 3310,
+  "datei": "vortraege/183-183.md",
+  "rohdaten": "rohdaten/183-183.json",
+  "sammeldatei": "lesen/181-188.md"
+ },
+ {
+  "playlist_nr": 184,
+  "titel": "(184) كتاب إحياء الموات ⧸اللباب⧸ الشيخ أدهم العاسمي",
+  "video_id": "WhrGle6b3Mo",
+  "dauer_s": 3003,
+  "datei": "vortraege/184-184.md",
+  "rohdaten": "rohdaten/184-184.json",
+  "sammeldatei": "lesen/181-188.md"
+ },
+ {
+  "playlist_nr": 185,
+  "titel": "(185) كتاب إحياء الموات من عبارة (وَمَنْ حَفَرَ بِئْراً فِي بَرِّيَةٍ) ⧸اللباب⧸ الشيخ أدهم العاسمي",
+  "video_id": "jYawd6N4VCM",
+  "dauer_s": 2647,
+  "datei": "vortraege/185-185.md",
+  "rohdaten": "rohdaten/185-185.json",
+  "sammeldatei": "lesen/181-188.md"
+ },
+ {
+  "playlist_nr": 186,
+  "titel": "(186) كتاب المأذون من عبارة (وَإِنْ حَجَرَ عَلَيْه) ⧸اللباب⧸ الشيخ أدهم العاسمي",
+  "video_id": "7ICGeO7nvW0",
+  "dauer_s": 2519,
+  "datei": "vortraege/186-186.md",
+  "rohdaten": "rohdaten/186-186.json",
+  "sammeldatei": "lesen/181-188.md"
+ },
+ {
+  "playlist_nr": 187,
+  "titel": "(187) كتاب المزارعة ⧸اللباب⧸ الشيخ أدهم العاسمي",
+  "video_id": "m6IiFU_Q6LE",
+  "dauer_s": 2118,
+  "datei": "vortraege/187-187.md",
+  "rohdaten": "rohdaten/187-187.json",
+  "sammeldatei": "lesen/181-188.md"
+ },
+ {
+  "playlist_nr": 188,
+  "titel": "(188) كتاب المزارعة من عبارة (وَمِنْ شَرَائِطِهَا أَنْ يَكُونَ الخَارجُ) ⧸اللباب⧸ الشيخ أدهم العاسمي",
+  "video_id": "24ugD4SfWtU",
+  "dauer_s": 2701,
+  "datei": "vortraege/188-188.md",
+  "rohdaten": "rohdaten/188-188.json",
+  "sammeldatei": "lesen/181-188.md"
+ }
+]
